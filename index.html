@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>gh-graph demo</title>
+        <style>
+            body {
+                font-family: Helvetica, Arial, sans-serif;
+                max-width: 720px;
+                margin: 40px auto;
+                padding: 0 20px;
+            }
+            code {
+                background: #f0f0f0;
+                padding: 1px 5px;
+                border-radius: 3px;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>gh-graph demo</h1>
+        <p>
+            A GitHub contribution graph rendered by
+            <code>gh-graph.js</code> — change the
+            <code>data-username</code> on the script tag to yours.
+        </p>
+        <div id="gh-graph"></div>
+        <!-- This demo page is always white, so the theme is pinned to
+             light; use data-theme="auto" to follow the system theme. -->
+        <script
+            src="gh-graph.js"
+            data-username="ArneshBanerjee"
+            data-theme="light"
+        ></script>
+    </body>
+</html>
