@@ -29,13 +29,17 @@ Set these on the script tag if you need them:
 <script
     src="gh-graph.js"
     data-username="octocat"
-    data-target="#my-container"  <!-- default: #gh-graph -->
-    data-theme="dark"            <!-- light | dark | auto (default) -->
+    data-target="#my-container"
+    data-theme="dark"
 ></script>
 ```
 
-`auto` follows the visitor's system theme. If your site is always light or
-always dark, set the theme explicitly so the colors match your background.
+`data-target` is the element to render into (default `#gh-graph`), and
+`data-theme` is `light`, `dark`, or `auto` (default).
+
+`auto` follows the visitor's system theme. If your site is always light
+or always dark, set the theme explicitly so the colors match your
+background.
 
 If you want more control (custom colors, hiding the legend or the total),
 call it from JS instead:
